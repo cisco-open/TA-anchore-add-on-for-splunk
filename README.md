@@ -1,0 +1,1 @@
+# TA-anchore-add-on-for-splunk
