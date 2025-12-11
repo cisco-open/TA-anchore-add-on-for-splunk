@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 # Python test set -- part 1, grammar.
 # This just tests whether the parser accepts them all.
 

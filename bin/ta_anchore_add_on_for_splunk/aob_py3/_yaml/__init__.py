@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 # This is a stub package designed to roughly emulate the _yaml
 # extension module, which previously existed as a standalone module
 # and has been moved into the `yaml` package namespace.

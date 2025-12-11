@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 """
 Fixer that changes zip(seq0, seq1, ...) into list(zip(seq0, seq1, ...)
 unless there exists a 'from future_builtins import zip' statement in the

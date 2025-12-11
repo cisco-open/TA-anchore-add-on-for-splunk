@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 """Fixer for import statements.
 If spam is being imported from the local directory, this import:
     from spam import eggs

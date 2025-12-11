@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 # This module contains abstractions for the input stream. You don't have to
 # looks further, there are no pretty code.
 #

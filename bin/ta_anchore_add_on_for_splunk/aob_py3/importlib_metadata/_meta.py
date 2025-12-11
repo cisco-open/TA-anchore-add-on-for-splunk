@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 from ._compat import Protocol
 from typing import Any, Dict, Iterator, List, Optional, TypeVar, Union, overload
 

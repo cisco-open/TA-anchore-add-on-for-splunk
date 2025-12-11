@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 from fractions import Fraction
 from urllib.parse import urldefrag, urljoin
 import re

@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 """Fix function attribute names (f.func_x -> f.__x__)."""
 # Author: Collin Winter
 

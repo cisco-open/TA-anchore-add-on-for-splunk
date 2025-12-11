@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 """Fixer for sys.exc_{type, value, traceback}
 
 sys.exc_type -> sys.exc_info()[0]

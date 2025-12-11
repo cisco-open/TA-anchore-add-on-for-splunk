@@ -1,3 +1,6 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
 
 import ta_anchore_add_on_for_splunk_declare
 

@@ -1,5 +1,9 @@
 #! /usr/bin/env python3
 
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 """Token constants (from "token.h")."""
 
 #  Taken from Python (r53757) and modified to include some tokens

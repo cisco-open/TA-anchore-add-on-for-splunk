@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 from collections.abc import Container, Iterable, Sized, Hashable
 from functools import reduce
 from pyrsistent._pmap import pmap

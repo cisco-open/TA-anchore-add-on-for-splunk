@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 # ply: ygen.py
 #
 # This is a support program that auto-generates different versions of the YACC parsing

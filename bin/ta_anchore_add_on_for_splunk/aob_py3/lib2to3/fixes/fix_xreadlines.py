@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 """Fix "for x in f.xreadlines()" -> "for x in f".
 
 This fixer will also convert g(f.xreadlines) into g(f.__iter__)."""

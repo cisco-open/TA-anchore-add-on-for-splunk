@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 """Sorted Containers -- Sorted List, Sorted Dict, Sorted Set
 
 Sorted Containers is an Apache2 licensed containers library, written in
