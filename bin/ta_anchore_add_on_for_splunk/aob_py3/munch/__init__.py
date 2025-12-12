@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 """ Munch is a subclass of dict with attribute-style access.
 
     >>> b = Munch()

@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 """The optimizer tries to constant fold expressions and modify the AST
 in place so that it should be faster to evaluate.
 

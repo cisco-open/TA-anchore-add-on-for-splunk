@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 """Fixer that changes 'a ,b' into 'a, b'.
 
 This also changes '{a :b}' into '{a: b}', but does not touch other

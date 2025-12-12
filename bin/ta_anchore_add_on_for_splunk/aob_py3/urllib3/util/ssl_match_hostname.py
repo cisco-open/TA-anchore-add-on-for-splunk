@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 """The match_hostname() function from Python 3.3.3, essential when using SSL."""
 
 # Note: This file is under the PSF license as the code comes from the python

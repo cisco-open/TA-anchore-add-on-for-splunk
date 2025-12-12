@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 import logging
 from os.path import basename, splitext
 from typing import BinaryIO, List, Optional, Set

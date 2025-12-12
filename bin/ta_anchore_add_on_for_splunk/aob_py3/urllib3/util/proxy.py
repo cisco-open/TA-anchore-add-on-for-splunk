@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 from .ssl_ import create_urllib3_context, resolve_cert_reqs, resolve_ssl_version
 
 

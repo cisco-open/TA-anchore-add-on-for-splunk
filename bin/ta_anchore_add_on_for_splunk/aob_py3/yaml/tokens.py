@@ -1,3 +1,6 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
 
 class Token(object):
     def __init__(self, start_mark, end_mark):

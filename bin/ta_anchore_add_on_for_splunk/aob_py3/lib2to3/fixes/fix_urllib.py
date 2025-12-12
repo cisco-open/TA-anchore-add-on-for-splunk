@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 """Fix changes imports of urllib which are now incompatible.
    This is rather similar to fix_imports, but because of the more
    complex nature of the fixing for urllib, it has its own fixer.

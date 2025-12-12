@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 """Fixer for it.next() -> next(it), per PEP 3114."""
 # Author: Collin Winter
 

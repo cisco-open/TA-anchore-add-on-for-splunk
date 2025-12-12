@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 """
 TLS with SNI_-support for Python 2. Follow these instructions if you would
 like to verify TLS certificates in Python 2. Note, the default libraries do

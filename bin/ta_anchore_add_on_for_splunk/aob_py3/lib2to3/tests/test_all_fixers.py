@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 """Tests that run all fixer modules over an input stream.
 
 This has been broken out into its own test module because of its

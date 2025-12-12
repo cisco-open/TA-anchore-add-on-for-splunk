@@ -1,3 +1,7 @@
+# Copyright 2025 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
+
 """A bottom-up tree matching algorithm implementation meant to speed
 up 2to3's matching process. After the tree patterns are reduced to
 their rarest linear path, a linear Aho-Corasick automaton is
