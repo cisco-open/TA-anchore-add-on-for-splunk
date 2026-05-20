@@ -1,6 +1,6 @@
 # Anchore Add-on For Splunk
 
-**Version:** 1.0.0  
+**Version:** 1.1.0  
 **Author:** Tanuj Bansal  
 **Splunk App ID:** TA-anchore-add-on-for-splunk
 
@@ -37,6 +37,54 @@ The Anchore Add-on for Splunk connects to Anchore APIs to collect vulnerability 
 - Anchore Engine/Enterprise with API access
 - Valid Anchore API credentials
 - HTTP Event Collector (HEC) configured in Splunk
+
+### Building the Package
+
+This add-on uses the [Splunk UCC Framework](https://splunk.github.io/addonfactory-ucc-generator/) to generate the distributable package.
+
+#### Requirements
+- Python 3.9+
+- `splunk-add-on-ucc-framework` package
+
+#### Build Steps
+
+```bash
+# Install UCC framework
+pip install splunk-add-on-ucc-framework
+
+# Navigate to the project root (where globalConfig.json is located)
+cd TA-anchore-add-on-for-splunk
+
+# Build the package with version
+ucc-gen build --ta-version 1.0.1
+
+# The built app will be in:
+# output/TA-anchore-add-on-for-splunk/
+```
+
+#### Project Structure
+
+```
+TA-anchore-add-on-for-splunk/
+├── globalConfig.json          # UCC configuration (inputs, settings, UI)
+├── package/                   # Source files
+│   ├── app.manifest          # App metadata
+│   ├── bin/                  # Python scripts and libraries
+│   ├── default/              # Splunk conf files
+│   ├── metadata/             # Permissions
+│   ├── README/               # Spec files
+│   ├── static/               # App icons
+│   └── *.md                  # Documentation files
+└── output/                   # Generated build output (do not commit)
+```
+
+#### Creating a Release Package
+
+```bash
+# After building, create the tarball for Splunkbase submission
+cd output
+tar -czf TA-anchore-add-on-for-splunk-1.0.1.tar.gz TA-anchore-add-on-for-splunk
+```
 
 ### Install Steps
 
@@ -230,6 +278,14 @@ This add-on was built using Splunk Add-on Builder. For customizations:
 3. Modify dashboard XML for visualization customizations
 
 ## Version History
+
+### v1.1.0
+- Migrated UI to Splunk UCC framework
+- Removed vulnerable JavaScript libraries (axios, moment.js)
+- Removed deprecated Mako template
+- Added Python version-specific library support (aob_py39)
+- Removed unused lib2to3 package
+- Added `python.required = 3.9` to inputs and REST handlers
 
 ### v1.0.0
 - Initial release

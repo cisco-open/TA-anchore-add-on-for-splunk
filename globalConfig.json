@@ -2,10 +2,9 @@
     "meta": {
         "name": "TA-anchore-add-on-for-splunk",
         "displayName": "Anchore Add-on For Splunk",
-        "version": "1.0.1",
+        "version": "1.1.0",
         "restRoot": "TA_anchore_add_on_for_splunk",
-        "schemaVersion": "0.0.8",
-        "_uccVersion": "5.48.0"
+        "schemaVersion": "0.0.10"
     },
     "pages": {
         "configuration": {
@@ -218,7 +217,6 @@
                 ],
                 "actions": [
                     "edit",
-                    "enable",
                     "delete",
                     "clone"
                 ]
