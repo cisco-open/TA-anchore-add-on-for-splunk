@@ -16,7 +16,7 @@ import re
 if sys.version_info[0] < 3:
     py_version = "aob_py2"
 else:
-    py_version = "aob_py3"
+    py_version = "aob_py{}{}".format(sys.version_info[0], sys.version_info[1])
 
 ta_name = 'TA-anchore-add-on-for-splunk'
 ta_lib_name = 'ta_anchore_add_on_for_splunk'
