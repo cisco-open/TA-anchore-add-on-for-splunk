@@ -71,6 +71,7 @@ sourcetype = anchore:vulnerabilities
 interval = 300
 api_url = https://your-anchore-engine.com/v2
 api_key = YOUR-ANCHORE-API-KEY
+account_name = your-anchore-account
 anchore_verify_ssl = True
 hec_url = https://your-splunk-instance.com/services/collector
 hec_token = YOUR-SPLUNK-HEC-TOKEN
@@ -84,6 +85,7 @@ disabled = 0
 |-----------|-------------|---------|
 | `api_url` | Anchore API endpoint URL | `https://anchore-engine.company.com/v2` |
 | `api_key` | Anchore API authentication key | `your-api-key-here` |
+| `account_name` | Anchore Account Data Context name | `all-users` |
 | `hec_url` | Splunk HTTP Event Collector URL | `https://splunk.company.com/services/collector` |
 | `hec_token` | Splunk HEC token for data ingestion | `your-hec-token-here` |
 | `interval` | Data collection interval (seconds) | `300` (5 minutes) |
